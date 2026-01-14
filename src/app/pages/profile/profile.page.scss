@@ -1,0 +1,32 @@
+.profile-name{
+    height: 15vh;
+    background-color: aqua;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.heading{
+    font-size: 40px;
+    font-weight: bolder;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+.profile-info{
+    display: flex;
+    gap: 200px;
+    padding: 30px;
+    margin-top: 50px;
+}
+.profile-img{
+    height:400px;
+    width: 300px;
+}
+.profile-des{
+    display:flex;
+    align-items: center;
+    font-size: 25px;
+    color:teal;
+    background: linear-gradient(135deg, #e0f7f6, #b2dfdb);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    border-radius: 16px;
+    padding: 40px;
+}
